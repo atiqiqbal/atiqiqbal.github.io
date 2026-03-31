@@ -1,35 +1,49 @@
 <!DOCTYPE html>
-
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <title>Atiq Iqbal</title>
-    <style>
-        body {
-            font-family: "Georgia", serif;
-            max-width: 800px;
-            margin: 60px auto;
-            line-height: 1.6;
-            color: #111;
-            background: #fff;
-        }
-        h1, h2 {
-            font-family: "Arial", sans-serif;
-        }
-        a {
-            color: #1a0dab;
-            text-decoration: none;
-        }
-        a:hover {
-            text-decoration: underline;
-        }
-        .section {
-            margin-top: 40px;
-        }
-        .small {
-            color: #555;
-        }
-    </style>
+<meta charset="UTF-8">
+<title>Atiq Iqbal</title>
+
+<style>
+body {
+    font-family: "Georgia", serif;
+    max-width: 800px;
+    margin: 60px auto;
+    line-height: 1.6;
+    color: #111;
+    background: #fff;
+}
+
+h1, h2 {
+    font-family: "Arial", sans-serif;
+}
+
+a {
+    color: #1a0dab;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+.section {
+    margin-top: 40px;
+}
+
+.small {
+    color: #555;
+    font-size: 14px;
+}
+
+.eq {
+    font-family: "Courier New", monospace;
+    background: #f5f5f5;
+    padding: 8px;
+    display: inline-block;
+    margin: 10px 0;
+}
+</style>
 </head>
 
 <body>
@@ -44,26 +58,78 @@ and geometric structure in frequency space.
 
 <p>
 My current focus is on difference-frequency generation (DFG), where effective 
-two-mode descriptions naturally lead to non-trivial eigenvalue topology 
-and geometric phase effects.
+two-mode descriptions lead to non-trivial eigenvalue topology and geometric phase effects.
 </p>
+
+<!-- ================= RESEARCH ================= -->
 
 <div class="section">
 <h2>Research</h2>
 
 <p>
-<strong>Non-Hermitian Structure in DFG</strong><br>
-Exploring effective two-mode Hamiltonians arising in difference-frequency generation, 
-with emphasis on anti-PT symmetry, exceptional points, and geometric phase.
+<strong>Non-Hermitian Structure in Difference-Frequency Generation</strong><br>
+I study effective two-mode dynamics arising in nonlinear optical systems. 
+Starting from coupled-mode equations, the DFG process can be reduced to a 
+2×2 non-Hermitian Hamiltonian exhibiting anti-PT symmetry.
+</p>
+
+<p>
+The effective Hamiltonian is:
+</p>
+
+<div class="eq">
+H = ( B/2   −k Ep )<br>
+&nbsp;&nbsp;&nbsp;&nbsp;( k Ep*  −B/2 )
+</div>
+
+<p>
+The eigenvalues are:
+</p>
+
+<div class="eq">
+E± = ± √(B²/4 − k² |Ep|²)
+</div>
+
+<p>
+This leads to distinct dynamical regimes:
+</p>
+
+<ul>
+<li><strong>Unbroken phase:</strong> complex eigenvalues → exponential growth/decay</li>
+<li><strong>Broken phase:</strong> real eigenvalues → oscillatory behavior</li>
+<li><strong>Exceptional point:</strong> |Ep| = B/(2k)</li>
+</ul>
+
+<p>
+The system admits a Bloch-vector representation, allowing geometric 
+interpretation in parameter space. Closed loops in parameter space 
+lead to non-trivial geometric phase accumulation.
 </p>
 
 <img src="plot.png" width="100%">
 
 <p class="small">
-Eigenvalue structure showing transition between distinct regimes.
+Eigenvalue structure showing transition between regimes.
 </p>
 
 </div>
+
+<!-- ================= KEY RESULTS ================= -->
+
+<div class="section">
+<h2>Key Results</h2>
+
+<ul>
+<li>Reduction of DFG dynamics to an effective 2×2 non-Hermitian Hamiltonian</li>
+<li>Identification of anti-PT symmetry in the system</li>
+<li>Analytical eigenvalue structure and phase transition</li>
+<li>Exceptional point separating dynamical regimes</li>
+<li>Geometric phase arising from parameter space evolution</li>
+</ul>
+
+</div>
+
+<!-- ================= NOTES ================= -->
 
 <div class="section">
 <h2>Notes</h2>
@@ -74,27 +140,27 @@ and non-Hermitian systems.
 </p>
 
 <ul>
-<li>Coupled mode equations and effective Hamiltonian</li>
-<li>Geometric phase in parameter space</li>
-<li>Eigenvalue topology near degeneracies</li>
+<li>Coupled mode equations and Hamiltonian reduction</li>
+<li>Eigenvalue structure and exceptional points</li>
+<li>Geometric phase in frequency space</li>
 </ul>
 
 </div>
 
+<!-- ================= WRITING ================= -->
+
 <div class="section">
 <h2>Writing</h2>
 
-<p>
-Short fragments exploring the conceptual side of physical systems.
-</p>
-
 <blockquote>
 Two modes interact.<br>
-One survives.<br>
-The other changes form.
+Energy flows.<br>
+Structure emerges.
 </blockquote>
 
 </div>
+
+<!-- ================= CV ================= -->
 
 <div class="section">
 <h2>CV</h2>
@@ -105,11 +171,13 @@ The other changes form.
 
 </div>
 
+<!-- ================= CONTACT ================= -->
+
 <div class="section">
 <h2>Contact</h2>
 
 <p>
-Email: <a href="mailto:atiqiqbal604@gmail.com">atiqiqbal604@gmail.com</a><br>
+Email: atiqiqbal6040@gmail.com<br>
 GitHub: <a href="https://github.com/atiqiqbal">github.com/atiqiqbal</a>
 </p>
 
